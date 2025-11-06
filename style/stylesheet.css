@@ -7,7 +7,7 @@
 
 ### Neutral
 
-- Blue 50: hsl(225, 100%, 98%)
+- Blue 50: 
 - Gray 600: hsl(224, 23%, 55%)
 */
     
@@ -19,6 +19,7 @@
     margin: 0;
     box-sizing: border-box;
 }
+
 
 body{
     background-color: hsl(225, 100%, 94%);
@@ -115,6 +116,11 @@ main {
         h2{
             font-size: 16px;
             font-weight: 900;
+            color: hsl(223, 47%, 23%);
+        }
+
+        .annual-plan p{
+            color: hsl(224, 23%, 55%);
         }
 
         .change{
